@@ -8,6 +8,7 @@
 - [Chowdhury Tafsir Ahmed Siddiki](https://github.com/ctafsiras)
 - [marmiju](https://github.com/marmiju)
 sardor Uchqunov
+- [Yuna Brouwer](https://github.com/yunabrouwer)
 - [Ernesto Donado](https://github.com/edonado2)
 - [Xephyronix](https://github.com/Xephyronix)
 - [Anurag]<--
